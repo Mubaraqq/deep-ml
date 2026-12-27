@@ -20,3 +20,18 @@ Implemented a K×K confusion matrix from scratch:
 - Raw count tallying for each `(true, predicted)` pair
 - Normalization modes: `None`, `'true'` (row-wise / recall-style), `'pred'` (column-wise / precision-style), `'all'` (overall proportion)
 - Zero-division handling with `np.divide(..., out=cm, where=...)`
+
+### Problem #833: Macro F1 Score for Multi-Class Classification
+Implemented Macro F1 from scratch:
+- Union of classes from `y_true` and `y_pred`
+- One-vs-rest TP/FP/FN tallying per class
+- Per-class precision, recall, and F1 with zero-division guards
+- Unweighted average across all classes
+
+### Problem #254: Silhouette Score for Clustering Evaluation
+Implemented the Silhouette Score from scratch:
+- `a(i)`: mean distance to other points in the same cluster
+- `b(i)`: minimum mean distance to points in any other cluster
+- Per-sample `s(i) = (b - a) / max(a, b)`
+- Overall score = mean of all `s(i)`, rounded to 4 decimals
+- Handled edge cases: one cluster, all singletons, singleton samples
