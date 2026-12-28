@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:40:02.564Z",
+  "generated_at": "2026-12-28T20:13:53.932Z",
   "items": {
     "problem:18": {
       "kind": "problem",
@@ -65,6 +65,19 @@
       "last_pushed_at": "2026-12-27T18:40:01.140Z",
       "language": "python",
       "lines": 76
+    },
+    "problem:827": {
+      "kind": "problem",
+      "id": "827",
+      "title": "Elbow Method for K-Means",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/827",
+      "path": "problems/0827-elbow-method-for-k-means",
+      "first_solved_at": "2026-12-28T20:13:51.593Z",
+      "last_pushed_at": "2026-12-28T20:13:51.593Z",
+      "language": "python",
+      "lines": 79
     }
   }
 }
