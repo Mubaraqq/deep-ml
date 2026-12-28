@@ -35,3 +35,14 @@ Implemented the Silhouette Score from scratch:
 - Per-sample `s(i) = (b - a) / max(a, b)`
 - Overall score = mean of all `s(i)`, rounded to 4 decimals
 - Handled edge cases: one cluster, all singletons, singleton samples
+
+---
+
+## Problem #827: Elbow Method for K-Means
+
+- Implemented K-Means from scratch to compute WCSS (inertia) for each candidate k.
+- Deterministic init: centroids = X[:k].
+- Lloyd loop: assign nearest centroid (squared Euclidean), recompute means, handle empty clusters.
+- Early stopping when assignments stop changing.
+- Computes WCSS using final assignments and centroids.
+- Example: X = [[0], [1], [10], [11]], k_values = [1, 2] → [101.0, 1.0].
